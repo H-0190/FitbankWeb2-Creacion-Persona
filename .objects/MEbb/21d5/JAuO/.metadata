@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Ingreso",
+  "Type": "Screen",
+  "Id": "JAuOfqbgdUSXeHYhG9eC0w",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/JAuOfqbgdUSXeHYhG9eC0w",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/21d5yKPWHk-lllBsBppMWQ",
+  "Created": "2024-11-27T16:40:56.4061612Z",
+  "Updated": "2024-11-27T16:41:43.4716002Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

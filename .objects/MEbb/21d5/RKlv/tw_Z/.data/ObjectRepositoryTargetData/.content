@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="5XcJDy6vUUSrjkc0VO1Syw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSLV;jsessionid=CC69B93A672F7EB773BA11473DC38402.uci1?first=FIRST&amp;islv=TRUE&amp;r=F11ctipoinst&amp;r=F11nombreinst&amp;r=FTipoInstitucion&amp;c=326002%3A1%3A327001-0&amp;v=&amp;c=326003%3A1&amp;v=&amp;c=327001%3AC&amp;v=IN%28%27EJP%27%2C%27MGP%27%2C%27FAP%27%2C%27PNP%27%29&amp;c=trndemo&amp;v=326002:1:327001-0-022200&amp;tran=0003&amp;sub=01&amp;qzPagina=1&amp;con=0&amp;LV=true&amp;transas=02:2200" DesignTimeRectangle="47, 544, 400, 18" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='SPAN' visibleinnertext='TRANSACCION REALIZADA CORRECTAMENTE111006' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' visibleinnertext='TRANSACCION REALIZADA CORRECTAMENTE111006' class='' /&gt;" Guid="a0f2c97d-d047-42eb-9c1c-426d37511647" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='FBSLV' title='FIT-BANK APPLICATION' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a19def4dc96e9d9ab57f57b46e880162.png" xmlns="">0zx3jwmh-GUi6g7Hh5C5w-A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

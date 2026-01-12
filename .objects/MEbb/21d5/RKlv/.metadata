@@ -1,0 +1,15 @@
+﻿{
+  "Name": "EntornoEmergente",
+  "Type": "Screen",
+  "Id": "RKlvZaVYU06uEUYC8DR-yA",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/RKlvZaVYU06uEUYC8DR-yA",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/21d5yKPWHk-lllBsBppMWQ",
+  "Created": "2024-11-27T22:12:53.5801403Z",
+  "Updated": "2024-11-27T22:14:28.5676329Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

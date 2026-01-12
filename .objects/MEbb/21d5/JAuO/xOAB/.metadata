@@ -1,0 +1,16 @@
+﻿{
+  "Name": "Contrasena",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "xOABmXz6LUWlwp5jh-bqmg",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/xOABmXz6LUWlwp5jh-bqmg",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/JAuOfqbgdUSXeHYhG9eC0w",
+  "Created": "2024-11-27T17:06:22.9291966Z",
+  "Updated": "2024-11-27T17:07:07.5644688Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

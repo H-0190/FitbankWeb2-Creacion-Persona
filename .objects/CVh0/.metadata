@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome FIT-BANK APPLICATION ENVIRONMENT",
+  "Type": "App",
+  "Id": "CVh0-PugqUmhXIgP2sO4aQ",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/CVh0-PugqUmhXIgP2sO4aQ",
+  "Created": "2025-06-11T21:55:09.5493205Z",
+  "Updated": "2025-06-11T21:55:09.5493205Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="eBg1Oz91b0urkKDTwIxnUg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSVS" DesignTimeRectangle="1795, 976, 57, 24" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' idx='2' /&gt;&lt;webctrl tableCol='5' tableRow='1' tag='INPUT' type='text' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl class='' aaname='' tag='INPUT' type='text' /&gt;" Guid="437273e9-2402-4133-97e7-43d235cd5cd4" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIT-BANK APPLICATION ENVIRONMENT' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1699, 976, 94, 24" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' idx='2' /&gt;&lt;webctrl isleaf='1' tableRow='1' tag='TD' visibleinnertext='Transacción:' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl isleaf='1' type='' tag='TD' visibleinnertext='Transacción:' class='' aaname='Transacción:' check:text='Transacción:' /&gt;" Guid="cd44d97f-1efb-4f65-a924-2262dfb0d823" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="99ef20cacb432beb92ed8146fd72e603.png" xmlns="">0IobPPwBTNEWAdObKU7-DBQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

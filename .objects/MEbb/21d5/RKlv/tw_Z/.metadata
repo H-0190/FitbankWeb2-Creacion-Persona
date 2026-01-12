@@ -1,0 +1,16 @@
+﻿{
+  "Name": "VerificacionCarga",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "tw_ZJU0GQ0GvxqEq05rFww",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/tw_ZJU0GQ0GvxqEq05rFww",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/RKlvZaVYU06uEUYC8DR-yA",
+  "Created": "2024-11-27T22:15:00.20192Z",
+  "Updated": "2024-11-27T22:16:02.5438239Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

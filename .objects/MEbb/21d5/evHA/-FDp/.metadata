@@ -1,0 +1,13 @@
+﻿{
+  "Name": "IncidenciaUsuario",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "-FDpm53py0SF-DBh31g8BQ",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/-FDpm53py0SF-DBh31g8BQ",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "Created": "2024-11-27T17:21:55.8027105Z",
+  "Updated": "2024-11-27T17:21:55.8027105Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

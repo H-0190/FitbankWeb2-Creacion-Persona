@@ -1,0 +1,16 @@
+﻿{
+  "Name": "TransaccionVerificacion",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Q8Qvw6PWfEmfXq-4Bcf7cQ",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/Q8Qvw6PWfEmfXq-4Bcf7cQ",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "Created": "2024-11-27T18:03:22.79075Z",
+  "Updated": "2024-11-27T18:04:20.3195862Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "UsuarioID",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "qk4107FQcEiihZTtERcGfg",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/qk4107FQcEiihZTtERcGfg",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/JAuOfqbgdUSXeHYhG9eC0w",
+  "Created": "2024-11-27T16:45:32.8352232Z",
+  "Updated": "2024-11-27T16:45:57.8708168Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

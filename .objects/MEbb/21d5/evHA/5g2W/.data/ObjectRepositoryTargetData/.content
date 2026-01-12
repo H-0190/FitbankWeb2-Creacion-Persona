@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DLFFpPYyGk6KSAMctQ8j2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSVS" DesignTimeRectangle="267, 450, 208, 22" DesignTimeScaleFactor="1.25" ElementType="DropDown" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='SELECT' idx='2' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='SELECT' type='' class='CBoxSmall' aaname='' /&gt;" Guid="028955c4-8cb4-48b5-a1cb-d6eb944db305" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIT-BANK APPLICATION ENVIRONMENT - 02 : 2200' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="90, 450, 55, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='Persona' tag='DIV' visibleinnertext='Persona' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='Persona' tag='DIV' visibleinnertext='Persona' type='' class='qpaws EtiqM' check:text='Persona' /&gt;" Guid="187b733c-e399-45a0-8767-ffdcff51d386" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8e45ce2c66156a9a15415d54525e5b82.png" xmlns="">0O7NBbyWh6U20Nch4A2yDeg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

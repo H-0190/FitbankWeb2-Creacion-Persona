@@ -1,0 +1,364 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "DireccionPersona.cs",
+      "uniqueId": "498f74e6-7ecf-45d2-a78c-bec0d934044c",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "DatabaseServer": {
+            "type": "string"
+          },
+          "DatabasePassword": {
+            "type": "string"
+          },
+          "DatabaseUserID": {
+            "type": "string"
+          },
+          "Cpersona": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "DatabaseServer",
+          "DatabasePassword",
+          "DatabaseUserID",
+          "Cpersona"
+        ]
+      }
+    },
+    {
+      "filePath": "ExceptionDeBiometria.cs",
+      "uniqueId": "c399bcea-ffc8-471b-9c08-017c0a95874f",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "DatabaseServer": {
+            "type": "string"
+          },
+          "DNI": {
+            "type": "string"
+          },
+          "DatabasePassword": {
+            "type": "string"
+          },
+          "DatabaseUserID": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "DatabaseServer",
+          "DNI",
+          "DatabasePassword",
+          "DatabaseUserID"
+        ]
+      }
+    },
+    {
+      "filePath": "ExecuteQuery.cs",
+      "uniqueId": "4ee701bf-c739-4672-8746-06be0fd4928b",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "DatabaseServer": {
+            "type": "string"
+          },
+          "DatabaseUserID": {
+            "type": "string"
+          },
+          "DatabasePassword": {
+            "type": "string"
+          },
+          "QueryInsert": {
+            "type": "string"
+          },
+          "QueryValidate": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "DatabaseServer",
+          "DatabaseUserID",
+          "DatabasePassword",
+          "QueryInsert",
+          "QueryValidate"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "Output": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "f158194a-8c90-44a0-9b95-f6d87c102fd8",
+      "type": "process"
+    },
+    {
+      "filePath": "VariablesSetting.cs",
+      "uniqueId": "79f94fcb-ecb4-474a-94ba-121abe5bd366",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "DNI": {
+            "type": "string"
+          },
+          "Papellido": {
+            "type": "string"
+          },
+          "Sapellido": {
+            "type": "string"
+          },
+          "Pnombre": {
+            "type": "string"
+          },
+          "Fnacimiento": {
+            "type": "string"
+          },
+          "DepartamentoNacimiento": {
+            "type": "string"
+          },
+          "ProvinciaNacimiento": {
+            "type": "string"
+          },
+          "DistritoNacimiento": {
+            "type": "string"
+          },
+          "Sexo": {
+            "type": "string"
+          },
+          "EstadoCivil": {
+            "type": "string"
+          },
+          "DepartamentoLegal": {
+            "type": "string"
+          },
+          "ProvinciaLegal": {
+            "type": "string"
+          },
+          "DistritoLegal": {
+            "type": "string"
+          },
+          "TipoViaLegal": {
+            "type": "string"
+          },
+          "NombreViaLegal": {
+            "type": "string"
+          },
+          "TipoNumeralLegal": {
+            "type": "string"
+          },
+          "NombreNumeralLegal": {
+            "type": "string"
+          },
+          "TipoLocalidad": {
+            "type": "string"
+          },
+          "NombreLocalidad": {
+            "type": "string"
+          },
+          "Correo": {
+            "type": "string"
+          },
+          "Telefono": {
+            "type": "string"
+          },
+          "Celular": {
+            "type": "string"
+          },
+          "GradoInstruccion": {
+            "type": "string"
+          },
+          "Actividad": {
+            "type": "string"
+          },
+          "Profesion": {
+            "type": "string"
+          },
+          "CentroTrabajo": {
+            "type": "string"
+          },
+          "ClaseCliente": {
+            "type": "string"
+          },
+          "TipoBanca": {
+            "type": "string"
+          },
+          "TipoSegmento": {
+            "type": "string"
+          },
+          "Funcionario": {
+            "type": "string"
+          },
+          "TipoPersona": {
+            "type": "string"
+          },
+          "SituacionLaboral": {
+            "type": "string"
+          },
+          "Institucion": {
+            "type": "string"
+          },
+          "Grado": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "DNI",
+          "Papellido",
+          "Sapellido",
+          "Pnombre",
+          "Fnacimiento",
+          "DepartamentoNacimiento",
+          "ProvinciaNacimiento",
+          "DistritoNacimiento",
+          "Sexo",
+          "EstadoCivil",
+          "DepartamentoLegal",
+          "ProvinciaLegal",
+          "DistritoLegal",
+          "TipoViaLegal",
+          "NombreViaLegal",
+          "TipoNumeralLegal",
+          "NombreNumeralLegal",
+          "TipoLocalidad",
+          "NombreLocalidad",
+          "Correo",
+          "Telefono",
+          "Celular",
+          "GradoInstruccion",
+          "Actividad",
+          "Profesion",
+          "CentroTrabajo",
+          "ClaseCliente",
+          "TipoBanca",
+          "TipoSegmento",
+          "Funcionario",
+          "TipoPersona",
+          "SituacionLaboral",
+          "Institucion",
+          "Grado"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "DNI": {
+            "type": "string"
+          },
+          "Papellido": {
+            "type": "string"
+          },
+          "Sapellido": {
+            "type": "string"
+          },
+          "Pnombre": {
+            "type": "string"
+          },
+          "Fnacimiento": {
+            "type": "string"
+          },
+          "DepartamentoNacimiento": {
+            "type": "string"
+          },
+          "ProvinciaNacimiento": {
+            "type": "string"
+          },
+          "DistritoNacimiento": {
+            "type": "string"
+          },
+          "Sexo": {
+            "type": "string"
+          },
+          "EstadoCivil": {
+            "type": "string"
+          },
+          "DepartamentoLegal": {
+            "type": "string"
+          },
+          "ProvinciaLegal": {
+            "type": "string"
+          },
+          "DistritoLegal": {
+            "type": "string"
+          },
+          "TipoViaLegal": {
+            "type": "string"
+          },
+          "NombreViaLegal": {
+            "type": "string"
+          },
+          "TipoNumeralLegal": {
+            "type": "string"
+          },
+          "NombreNumeralLegal": {
+            "type": "string"
+          },
+          "TipoLocalidad": {
+            "type": "string"
+          },
+          "NombreLocalidad": {
+            "type": "string"
+          },
+          "Correo": {
+            "type": "string"
+          },
+          "Telefono": {
+            "type": "string"
+          },
+          "Celular": {
+            "type": "string"
+          },
+          "GradoInstruccion": {
+            "type": "string"
+          },
+          "Actividad": {
+            "type": "string"
+          },
+          "Profesion": {
+            "type": "string"
+          },
+          "CentroTrabajo": {
+            "type": "string"
+          },
+          "ClaseCliente": {
+            "type": "string"
+          },
+          "TipoBanca": {
+            "type": "string"
+          },
+          "TipoSegmento": {
+            "type": "string"
+          },
+          "Funcionario": {
+            "type": "string"
+          },
+          "TipoPersona": {
+            "type": "string"
+          },
+          "SituacionLaboral": {
+            "type": "string"
+          },
+          "Institucion": {
+            "type": "string"
+          },
+          "Grado": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

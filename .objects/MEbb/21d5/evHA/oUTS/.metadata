@@ -1,0 +1,16 @@
+﻿{
+  "Name": "TransaccionBox",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "oUTSzgu7h06KUKmYYuY3QA",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/oUTSzgu7h06KUKmYYuY3QA",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "Created": "2024-11-27T18:00:19.1727002Z",
+  "Updated": "2024-11-27T18:01:43.0098333Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome FIT-BANK APPLICATION ENVIRONMENT",
+  "Type": "Screen",
+  "Id": "w8amxFZYc0qY-5kVkhbYcQ",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/w8amxFZYc0qY-5kVkhbYcQ",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/TfKxvxJIsEqsSS-ozQEWTQ",
+  "Created": "2025-06-11T21:55:09.5737508Z",
+  "Updated": "2025-06-11T21:55:09.5737508Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

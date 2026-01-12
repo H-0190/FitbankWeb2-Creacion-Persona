@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Entorno_02_2200",
+  "Type": "Screen",
+  "Id": "evHAhuvCRUiTvCVQ14XlIA",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/21d5yKPWHk-lllBsBppMWQ",
+  "Created": "2024-11-27T17:11:50.1303686Z",
+  "Updated": "2024-11-27T17:14:42.5855993Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

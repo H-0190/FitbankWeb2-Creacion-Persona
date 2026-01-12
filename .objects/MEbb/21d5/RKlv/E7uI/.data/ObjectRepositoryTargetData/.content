@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0r_3CeMMc0mnkieFE1K_Tg" Reference="e4m_MUphv0KdoVHNQ6vpvg/E7uI-ahtT0aalkX629oUQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSLV;jsessionid=1058752C8ED7F2DD2BB305CF785E22F9.uci1?first=FIRST&amp;islv=TRUE&amp;r=F11ctipoinst&amp;r=F11nombreinst&amp;r=FTipoInstitucion&amp;c=326002%3A1%3A327001-0&amp;v=&amp;c=326003%3A1&amp;v=&amp;c=327001%3AC&amp;v=IN%28%27EJP%27%2C%27MGP%27%2C%27FAP%27%2C%27PNP%27%29&amp;c=trndemo&amp;v=326002:1:327001-0-022200&amp;tran=0003&amp;sub=01&amp;qzPagina=1&amp;con=0&amp;LV=true&amp;transas=02:2200" DesignTimeRectangle="34, 300, 27, 18" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzyAccuracy="0.7" Guid="13b55f01-f6db-48fd-99bb-e78c0ed469de" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='FBSLV' title='FIT-BANK APPLICATION' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.FullSelectorArgument>
+        <p:InArgument x:TypeArguments="x:String">
+          <p:CSharpValue x:TypeArguments="x:String">string.Format("&lt;webctrl aaname='{0}' tag='A' /&gt;", Institucion)</p:CSharpValue>
+        </p:InArgument>
+      </TargetAnchorable.FullSelectorArgument>
+      <TargetAnchorable.FuzzySelectorArgument>
+        <p:InArgument x:TypeArguments="x:String">
+          <p:CSharpValue x:TypeArguments="x:String">string.Format("&lt;webctrl aaname='{0}' tag='A' type='' class='' check:innerText='{0}' /&gt;", Institucion)</p:CSharpValue>
+        </p:InArgument>
+      </TargetAnchorable.FuzzySelectorArgument>
+      <imageRef attrName="InformativeScreenshot" originalValue="eedaa0ff508c2e987a51bec1081ff01c.png" xmlns="">0kBlMUAnMrE-0aePqz-dC4w</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="FAP" Name="Institucion" />
+    </scg:List>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

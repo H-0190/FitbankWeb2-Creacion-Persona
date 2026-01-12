@@ -1,0 +1,15 @@
+﻿{
+  "Name": "FitbankWeb2Persona",
+  "Description": "FitbankWeb2 para creacion de personas",
+  "Type": "App",
+  "Id": "MEbbbRKW_Umo8mpgWubwFw",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/MEbbbRKW_Umo8mpgWubwFw",
+  "Created": "2024-11-27T16:40:01.4386805Z",
+  "Updated": "2024-11-27T16:43:44.6769288Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,16 @@
+﻿{
+  "Name": "TipoInstitucionClick",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "E7uI-ahtT0aalkX629oUQg",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/E7uI-ahtT0aalkX629oUQg",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/RKlvZaVYU06uEUYC8DR-yA",
+  "Created": "2024-11-27T22:30:45.3446794Z",
+  "Updated": "2024-11-27T22:32:13.7628099Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

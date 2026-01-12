@@ -1,0 +1,204 @@
+﻿{
+  "Metadata": {
+    "Id": "03e56b85-0e91-4ccd-88db-cb9ecfa5b04c",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "FitbankForm",
+    "Width": 1024,
+    "Height": 720,
+    "Theme": "Flatly",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "tag": "h3",
+        "content": "Fitbank Web 2 (Generacion Personas)",
+        "key": "label",
+        "input": false,
+        "tableView": false,
+        "label": "Label",
+        "type": "label"
+      },
+      {
+        "label": "Transaccion",
+        "widget": "choicesjs",
+        "tableView": true,
+        "data": {
+          "values": [
+            {
+              "label": "02-3200",
+              "value": "023200"
+            },
+            {
+              "label": "02-2200",
+              "value": "022200"
+            }
+          ]
+        },
+        "validate": {
+          "required": true
+        },
+        "key": "Transaccion",
+        "type": "select",
+        "input": true
+      },
+      {
+        "title": "Conexión con Base de Datos",
+        "collapsible": true,
+        "key": "conexionConBaseDeDatos",
+        "type": "panel",
+        "label": "Panel",
+        "input": false,
+        "tableView": false,
+        "components": [
+          {
+            "label": "Database Server",
+            "labelPosition": "left-left",
+            "tableView": true,
+            "validate": {
+              "required": true
+            },
+            "key": "DatabaseServer",
+            "type": "textfield",
+            "input": true
+          },
+          {
+            "label": "Database User ID",
+            "labelPosition": "left-left",
+            "tableView": true,
+            "validate": {
+              "required": true
+            },
+            "key": "DatabaseUserID",
+            "type": "textfield",
+            "input": true
+          },
+          {
+            "label": "Database Password",
+            "labelPosition": "left-left",
+            "tableView": true,
+            "defaultValue": "Calidad$22",
+            "truncateMultipleSpaces": true,
+            "validate": {
+              "required": true
+            },
+            "key": "DatabasePassword",
+            "type": "textfield",
+            "input": true
+          }
+        ],
+        "collapsed": true
+      },
+      {
+        "label": "Table",
+        "cellAlignment": "left",
+        "key": "table",
+        "type": "table",
+        "input": false,
+        "tableView": false,
+        "rows": [
+          [
+            {
+              "components": [
+                {
+                  "label": "Archivo de Casos",
+                  "labelPosition": "left-left",
+                  "tableView": true,
+                  "validate": {
+                    "required": true
+                  },
+                  "key": "RutaExcel",
+                  "type": "textfield",
+                  "input": true
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "label": "Buscar Excel",
+                  "action": "event",
+                  "showValidations": false,
+                  "theme": "secondary",
+                  "leftIcon": "fa fa-search",
+                  "tableView": false,
+                  "key": "BuscarExcel",
+                  "type": "button",
+                  "input": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "components": [
+                {
+                  "label": "Carpeta Resultados",
+                  "labelPosition": "left-left",
+                  "tableView": true,
+                  "validate": {
+                    "required": true
+                  },
+                  "key": "CarpetaRaiz",
+                  "type": "textfield",
+                  "input": true
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "label": "Buscar Carpeta",
+                  "action": "event",
+                  "showValidations": false,
+                  "theme": "secondary",
+                  "leftIcon": "fa fa-search",
+                  "tableView": false,
+                  "key": "BuscarCarpeta",
+                  "type": "button",
+                  "input": true
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "components": [
+                {
+                  "label": "Cerrar",
+                  "action": "event",
+                  "showValidations": false,
+                  "theme": "danger",
+                  "tableView": false,
+                  "key": "Cerrar",
+                  "type": "button",
+                  "input": true
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "label": "Iniciar Flujo",
+                  "action": "event",
+                  "showValidations": false,
+                  "theme": "success",
+                  "disableOnInvalid": true,
+                  "tableView": false,
+                  "key": "IniciarFlujo",
+                  "type": "button",
+                  "input": true
+                }
+              ]
+            }
+          ]
+        ],
+        "numCols": 2
+      }
+    ]
+  }
+}

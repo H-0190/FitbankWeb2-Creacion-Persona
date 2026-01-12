@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rN1RZSGDzUeKM9MzBLOpZw" Reference="e4m_MUphv0KdoVHNQ6vpvg/Q8Qvw6PWfEmfXq-4Bcf7cQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSVS" DesignTimeRectangle="103, 979, 236, 18" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' idx='2' /&gt;&lt;webctrl tableRow='1' tag='SPAN' visibleinnertext='Formulario Cargado: OK.00005' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' visibleinnertext='Formulario Cargado: OK.00005' class='' /&gt;" Guid="41ece978-5966-4326-b1d2-56fb886129fa" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIT-BANK APPLICATION ENVIRONMENT - 02 : 2200' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c933041cdc0a6989ce48029341f7ca99.png" xmlns="">0BHqXVjilX0uh22tUipS8Ow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

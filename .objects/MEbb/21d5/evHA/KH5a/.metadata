@@ -1,0 +1,16 @@
+﻿{
+  "Name": "TipoInstitucionBox",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "KH5azejv_kChTRXGR927yg",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/KH5azejv_kChTRXGR927yg",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "Created": "2024-11-27T21:56:36.9041017Z",
+  "Updated": "2024-11-27T21:57:57.8591167Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

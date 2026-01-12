@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IGKXDhgVd0mjix7iSXMKrQ" Reference="e4m_MUphv0KdoVHNQ6vpvg/-FDpm53py0SF-DBh31g8BQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSVS" CVScreenId="95988e8f-d228-4764-b062-9903909743e3" CvTextArea="50, 289, 688, 15" CvTextArgument="EL USUARIO NGONZALES ESTA EN SESION EN LA TERMINAL CAJA193PRU" CvType="Text" DesignTimeRectangle="52, 285, 687, 20" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl css-selector='body&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;h5&amp;gt;font&amp;gt;b' tableRow='3' tag='B' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' class='' tag='B' aaname='EL * NGONZALES ESTA EN SESION EN LA TERMINAL *' /&gt;" Guid="4d1426fc-ccf7-448a-a928-f26aac81893a" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIT-BANK Autenticación' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="cd124342332604b48712e72ae53b21fb.png" xmlns="">0fz6CJyRNy0qXoF9m1mIdiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

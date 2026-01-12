@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="LJZY1zqtiUaXvdD6729Svg" Reference="e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" BrowserType="Chrome" ContentHash="XJY7wF1vCEGtMz-_oF8llw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAADfSURBVDhPlZJREYMwEESDBCRUAhIqAQlIQEIVVEIlIAEDnUFCJSAh3c3c0pDQBD7eDAl7m8vmnPe+OeLt3A3MYLD1BDz3Y93OAD9bcLfv0QpmWz/AFOtJaqBTKKYZTbpYk/LXIN4vkWWA4nCFswQDFD0BA+tTQQ0ZsO0tsCvIYDGDMRXUyDK4ijrowQcwh92g1JABC5XD6SckMuAryECTWBwgsWXAQsD55wTyOjRb7F8HOGTZU2chQkAjdRM6AppQssb6IwN2sUoM2FGcEWQFAwIRTXhya+uBhcbrp/XNF0WGf+HMyJ0dAAAAAElFTkSuQmCC" Reference="e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA" Selector="&lt;html app='chrome.exe' title='FIT-BANK *' /&gt;" Title="FIT-BANK Autenticación" Url="http://10.0.2.50:8180/WEB/FBSVS">
+      <imageRef attrName="InformativeScreenshot" originalValue="e7e9798ab7391b8da3b79f4fac0df6b0.jpg" xmlns="">0oAzy3laNe0GHk8GsH77lYQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

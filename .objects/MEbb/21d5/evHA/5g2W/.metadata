@@ -1,0 +1,16 @@
+﻿{
+  "Name": "TipoPersonaItem",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "5g2W2QlMy0GeuR_-bPJ5vA",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/5g2W2QlMy0GeuR_-bPJ5vA",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/evHAhuvCRUiTvCVQ14XlIA",
+  "Created": "2024-11-27T21:45:53.1168988Z",
+  "Updated": "2024-11-27T21:47:59.581187Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

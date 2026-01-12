@@ -1,0 +1,88 @@
+{
+  "name": "FitbankWeb2-Creacion-Persona",
+  "projectId": "0e812062-6cdf-46fe-98ed-a6977197df4b",
+  "description": "Formato de casos de testeo con Fitbank Web 2 en Chrome",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Database.Activities": "[1.9.0]",
+    "UiPath.Excel.Activities": "[2.24.3]",
+    "UiPath.Form.Activities": "[24.10.5]",
+    "UiPath.Mail.Activities": "[1.24.2]",
+    "UiPath.System.Activities": "[24.10.6]",
+    "UiPath.Testing.Activities": "[24.10.3]",
+    "UiPath.UIAutomation.Activities": "[24.10.10]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "24.10.1.0",
+  "projectVersion": "1.0.11-alpha.1",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "f158194a-8c90-44a0-9b95-f6d87c102fd8",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "VariablesSetting.cs",
+      "uniqueId": "79f94fcb-ecb4-474a-94ba-121abe5bd366",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "ExceptionDeBiometria.cs",
+      "uniqueId": "c399bcea-ffc8-471b-9c08-017c0a95874f",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "ExecuteQuery.cs",
+      "uniqueId": "4ee701bf-c739-4672-8746-06be0fd4928b",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "DireccionPersona.cs",
+      "uniqueId": "498f74e6-7ecf-45d2-a78c-bec0d934044c",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

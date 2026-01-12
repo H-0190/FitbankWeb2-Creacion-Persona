@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Element 'FIT-BANK APPLICATION'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "SvinQopkP0GjFb4e-dkCHg",
+  "Reference": "e4m_MUphv0KdoVHNQ6vpvg/SvinQopkP0GjFb4e-dkCHg",
+  "ParentRef": "e4m_MUphv0KdoVHNQ6vpvg/w8amxFZYc0qY-5kVkhbYcQ",
+  "Created": "2025-06-11T21:55:09.8821362Z",
+  "Updated": "2025-06-11T21:55:09.8821362Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

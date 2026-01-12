@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="S6Ai_poI3kG5vBjT1DyoQg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="http://10.0.2.50:8180/WEB/FBSVS" DesignTimeRectangle="1003, 460, 20, 20" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='...' class='Boton' idx='25' tag='INPUT' type='button' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='...' class='Boton' tag='INPUT' type='button' /&gt;" Guid="149cf646-a0b3-4f71-9dcc-231a8a15577d" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='FIT-BANK APPLICATION ENVIRONMENT - 02 : 2200' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="697, 461, 115, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='Inst. FFAA y PNP' tag='DIV' visibleinnertext='Inst. FFAA y PNP' /&gt;" FuzzyAccuracy="0.7" FuzzySelectorArgument="&lt;webctrl tag='FRAME' /&gt;&lt;webctrl aaname='Inst. FFAA y PNP' tag='DIV' visibleinnertext='Inst. FFAA y PNP' type='' class='qpaws EtiqM' check:text='Inst. FFAA y PNP' /&gt;" Guid="a1c5e995-5cc4-4c52-aa08-2017fb6807ba" ImageBase64="" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3b3276b768b9fc4683afb3ced31a3d38.png" xmlns="">0Uso_BiGJkUOmZfOLgvTveA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

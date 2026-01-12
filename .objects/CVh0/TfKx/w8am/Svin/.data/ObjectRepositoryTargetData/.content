@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Rt3KnyGwk0a-9cz9n0ar8w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="10.0.2.50/WEB/FBSLV;jsessionid=F92CBFDC7ADA6938067DEB5E72DF0519.uci1" DesignTimeRectangle="47, 546, 343, 18" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='SPAN' aaname='TRANSACCION REALIZADA CORRECTAMENTE' /&gt;" Guid="69aa3f01-5210-4723-8bbf-d6675d698ef9" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='FBSLV' title='FIT-BANK APPLICATION' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="178abae7a1ab3b9dff5811c653779969.png" xmlns="">0Yr1faSwMLE-g_iUBk1j-YA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
